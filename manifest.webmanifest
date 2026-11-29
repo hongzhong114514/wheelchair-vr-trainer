@@ -1,0 +1,1 @@
+{"name":"基于虚拟技术的数字化轮椅训练系统","short_name":"数字化轮椅训练","description":"虚实交互轮椅训练平台：3D 虚拟训练、数字孪生、标定测试与量化评估","start_url":"/wheelchair-vr-trainer/","display":"standalone","background_color":"#0B1320","theme_color":"#0B7285","lang":"zh-CN","scope":"/wheelchair-vr-trainer/","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml"}]}

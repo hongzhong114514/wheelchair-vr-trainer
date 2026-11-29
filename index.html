@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B7285" />
+    <title>基于虚拟技术的数字化轮椅训练系统</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <script type="module" crossorigin src="/wheelchair-vr-trainer/assets/index-CYClUIS8.js"></script>
+    <link rel="modulepreload" crossorigin href="/wheelchair-vr-trainer/assets/vendor-react-Bxu8I6ot.js">
+    <link rel="modulepreload" crossorigin href="/wheelchair-vr-trainer/assets/vendor-three-fE5CCDRf.js">
+    <link rel="modulepreload" crossorigin href="/wheelchair-vr-trainer/assets/vendor-data-R8xUtNsA.js">
+    <link rel="stylesheet" crossorigin href="/wheelchair-vr-trainer/assets/index-DfYUPOhs.css">
+  <link rel="manifest" href="/wheelchair-vr-trainer/manifest.webmanifest"></head>
+  <body class="bg-background text-foreground antialiased selection:bg-primary/20">
+    <div id="root"></div>
+    <script>
+      (function () {
+        if (window.location.protocol === 'file:') {
+          var root = document.getElementById('root');
+          if (root) {
+            root.innerHTML =
+              '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#f8fafc;color:#0f172a;font-family:\'Microsoft YaHei\',system-ui,sans-serif;">' +
+              '<div style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;padding:32px;box-shadow:0 12px 32px rgba(15,23,42,0.08);">' +
+              '<div style="display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;margin-bottom:16px;">检测到本地文件直接打开（file://）</div>' +
+              '<h1 style="margin:0 0 12px;font-size:22px;line-height:1.4;font-weight:700;">请勿直接双击 index.html 打开本系统</h1>' +
+              '<p style="margin:0 0 16px;font-size:14px;line-height:1.7;color:#475569;">现代浏览器出于安全限制，不允许在 <code>file://</code> 协议下加载 ES Module、3D 物理引擎与虚拟台架 Web Worker，因此直接双击会导致页面无法运行。</p>' +
+              '<div style="background:#f1f5f9;border-radius:12px;padding:16px 20px;margin-bottom:20px;">' +
+              '<div style="font-size:14px;font-weight:600;margin-bottom:8px;color:#0f172a;">正确启动方式（二选一）：</div>' +
+              '<ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:#334155;">' +
+              '<li><strong>答辩 / 日常演示（推荐）</strong>：返回项目根目录，双击 <strong><code>启动演示版.bat</code></strong>，等待自动构建并弹出浏览器。</li>' +
+              '<li><strong>本地开发调试</strong>：返回项目根目录，双击 <strong><code>启动开发版.bat</code></strong>；或在终端运行 <code>pnpm.cmd dev</code> 后访问 <code>http://localhost:5173/</code>。</li>' +
+              '</ol>' +
+              '</div>' +
+              '<p style="margin:0;font-size:12px;line-height:1.6;color:#64748b;">基于虚拟技术的数字化轮椅训练系统 · 本系统为训练与教学研究平台，不用于疾病诊断与治疗，不替代康复治疗师的专业判断。</p>' +
+              '</div></div>';
+          }
+          window.__WHEELCHAIR_FILE_PROTOCOL_BLOCKED__ = true;
+        }
+      })();
+    </script>
+  </body>
+</html>
